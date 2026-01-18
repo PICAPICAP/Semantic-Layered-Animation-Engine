@@ -55,9 +55,13 @@ English: Is this a revolutionary blueprint for the future of video, or just a so
 相關引用與參考來源
 
 以下為支援本方案技術邏輯的權威標準與技術文檔：
+
 [1] glTF™ 2.0 Specification (Khronos Group): 定義 3D 節點與骨架層次結構的核心標準。 registry.khronos.org
+
 [2] JSON-LD 1.1 語義數據標準 (W3C): 提供語義化連結數據，確保標籤在不同設備間具有通用理解。 www.w3.org
+
 [3] WebGPU API 標準 (W3C): 支援瀏覽器端（如 Gemini）進行高效能、低功耗之本地即時渲染。 www.w3.org
+
 [4] NVIDIA 神經渲染與 DLSS 技術研究: 支援端點設備自動化進行生成式影像升級的理論基礎。 www.nvidia.com
 OpenUSD (Universal Scene Description): 支援複雜場景分層標註與語義交換的專業格式標準。 openusd.org
 
